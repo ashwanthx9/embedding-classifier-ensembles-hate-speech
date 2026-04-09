@@ -1,2 +1,17 @@
-# embedding-classifier-ensembles-hate-speech
-Full implementation of my Master’s project on hate-speech detection. Benchmarks TF-IDF, GloVe, and BERT-family models with CNN/BiLSTM/MLP, builds heterogeneous ensembles, and evaluates on EDOS, Davidson, and HateXplain, achieving up to +10% macro-F1 with detailed cross-domain error analysis.
+# Evaluating Embedding–Classifier Architectures & Heterogeneous Ensembles for Hate-Speech Detection
+
+> **Summary**: This repo compares shallow & contextual **embedding–classifier** pipelines and builds **heterogeneous ensembles** across EDOS, Davidson, and HateXplain datasets. In experiments, ensembles delivered **~+10% macro-F1** over single models and showed stronger **cross-domain generalisation**.
+
+---
+
+## Project Scope
+- Benchmark **embedding→classifier** pairs (TF-IDF→LR/SVM/XGB, GloVe→CNN/BiLSTM/MLP, BERT-family→CNN/BiLSTM/MLP).  
+- Build **ensembles** (soft/weighted voting, stacking) across best-per-family models.  
+- Evaluate **in-domain** and **cross-domain** generalisation.  
+- Perform **detailed error analysis**:  
+  - Group errors by model agreement/disagreement.  
+  - Highlight implicit hate (sarcasm, humour, coded terms).  
+  - Provide insights into model weaknesses and complementarity.  
+- Provide training/evaluation pipelines, configs, and reproducible results.
+
+**Content warning**: Datasets contain hateful/offensive text, used strictly for research.
